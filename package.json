@@ -12,7 +12,7 @@
         "node": "^24.21.0"
     },
     "packageManager": "pnpm@12.8.1",
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "bugs": "https://github.com/GitRuozhi/EhBilingual/issues",
     "homepage": "https://github.com/GitRuozhi/EhBilingual",
     "type": "module",
